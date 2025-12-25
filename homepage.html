@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>LangLink · Главная</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="bg-container">
+      <div class="bg-gradient"></div>
+      <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+      </div>
+    </div>
+
+    <header class="nav">
+      <h1 class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none">
+          <circle
+            cx="12"
+            cy="12"
+            r="3"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path d="M12 1v6M12 17v6" stroke="currentColor" stroke-width="2" />
+          <path
+            d="M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path d="M1 12h6M17 12h6" stroke="currentColor" stroke-width="2" />
+          <path
+            d="M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </svg>
+        <span class="logo-text">LangLink</span>
+      </h1>
+      <nav class="nav-menu">
+        <a href="#features" class="nav-link">Возможности</a>
+        <a href="#about" class="nav-link">О проекте</a>
+        <a href="#contact" class="nav-link">Контакты</a>
+        <a href="index.html" class="btn-primary">Войти в приложение</a>
+      </nav>
+    </header>
+
+    <main class="homepage">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Революция в видеопереводе
+            <span class="gradient-text">начинается здесь</span>
+          </h1>
+          <p class="hero-description">
+            LangLink — платформа нового поколения для мгновенного видеоперевода.
+            Преодолевайте языковые барьеры в режиме реального времени с помощью
+            передовых технологий искусственного интеллекта.
+          </p>
+          <div class="hero-stats">
+            <div class="stat-badge">
+              <span class="stat-number">5+</span>
+              <span class="stat-text">языков</span>
+            </div>
+            <div class="stat-badge">
+              <span class="stat-number">99.9%</span>
+              <span class="stat-text">точность</span>
+            </div>
+            <div class="stat-badge">
+              <span class="stat-number">0.3с</span>
+              <span class="stat-text">задержка</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="index.html" class="btn-primary large">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 1v6M12 17v6" />
+              </svg>
+              Начать сейчас
+            </a>
+            <button class="btn-secondary large" onclick="scrollToDemo()">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                <polygon points="5,3 19,12 5,21 5,3" />
+              </svg>
+              Смотреть демо
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-demo-container">
+            <div class="language-selector-demo">
+              <div class="language-option active">🇷🇺 RU</div>
+              <div class="language-option">🇺🇸 EN</div>
+              <div class="language-option">🇩🇪 DE</div>
+              <div class="language-option">🇪🇸 ES</div>
+              <div class="language-option">🇫🇷 FR</div>
+            </div>
+            <div class="translation-demo">
+              <div class="demo-card">
+                <div class="demo-header">HD (720p)</div>
+                <div class="demo-content">
+                  <div class="wave-animation">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Demo Section -->
+      <section id="demo" class="demo-section">
+        <div class="container">
+          <h2 class="section-title">Попробуйте прямо сейчас</h2>
+          <div class="demo-interface">
+            <div class="demo-video-container">
+              <div class="demo-video">
+                <div class="video-placeholder">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <rect x="3" y="5" width="15" height="14" rx="2" />
+                    <polygon points="19 7 23 5 23 19 19 17 19 7" />
+                  </svg>
+                  <span>Ваше видео</span>
+                </div>
+                <div class="subtitle-overlay">
+                  <div class="subtitle-text" id="demo-subtitle">
+                    Привет! Как дела? Меня зовут Анна.
+                  </div>
+                </div>
+              </div>
+              <div class="demo-controls">
+                <button
+                  class="demo-btn active"
+                  onclick="simulateTranslation('ru')"
+                >
+                  🇷🇺 RU
+                </button>
+                <button class="demo-btn" onclick="simulateTranslation('en')">
+                  🇺🇸 EN
+                </button>
+                <button class="demo-btn" onclick="simulateTranslation('de')">
+                  🇩🇪 DE
+                </button>
+                <button class="demo-btn" onclick="simulateTranslation('es')">
+                  🇪🇸 ES
+                </button>
+                <button class="demo-btn" onclick="simulateTranslation('fr')">
+                  🇫🇷 FR
+                </button>
+              </div>
+            </div>
+
+            <div class="demo-features">
+              <div class="demo-feature">
+                <div class="demo-feature-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg>
+                </div>
+                <div class="demo-feature-content">
+                  <h4>Мгновенный перевод</h4>
+                  <p>Переводим речь менее чем за 0.3 секунды</p>
+                </div>
+              </div>
+
+              <div class="demo-feature">
+                <div class="demo-feature-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path d="M9 12l2 2 4-4" />
+                    <circle cx="12" cy="12" r="9" />
+                  </svg>
+                </div>
+                <div class="demo-feature-content">
+                  <h4>Высокая точность</h4>
+                  <p>99.9% точность перевода с учетом контекста</p>
+                </div>
+              </div>
+
+              <div class="demo-feature">
+                <div class="demo-feature-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path
+                      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                    />
+                  </svg>
+                </div>
+                <div class="demo-feature-content">
+                  <h4>AI-технологии</h4>
+                  <p>Передовые нейронные сети для естественного перевода</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section-title">Возможности платформы</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <path
+                    d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-title">Мгновенный перевод</h3>
+              <p class="feature-description">
+                Переводим речь в реальном времени с поддержкой более 5 языков
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <rect x="3" y="5" width="15" height="14" rx="2" />
+                  <polygon points="19 7 23 5 23 19 19 17 19 7" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Видеозвонки HD</h3>
+              <p class="feature-description">
+                Кристально чистое видео и аудио для комфортного общения
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <path
+                    d="M12 1a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3"
+                  />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <path d="M12 19v4" />
+                  <path d="M8 23h8" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Озвучка текста</h3>
+              <p class="feature-description">
+                Преобразование текста в речь с настройкой голоса и интонации
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path
+                    d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-title">Групповые комнаты</h3>
+              <p class="feature-description">
+                Создавайте комнаты для общения с несколькими участниками
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <path
+                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-title">AI-переводчик</h3>
+              <p class="feature-description">
+                Точный перевод с учетом контекста и культурных особенностей
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <circle cx="12" cy="16" r="1" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Безопасность</h3>
+              <p class="feature-description">
+                Шифрование данных и приватность ваших разговоров
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-text">
+              <h2 class="section-title">О LangLink</h2>
+              <p class="about-description">
+                Мы верим, что языковые барьеры не должны мешать человеческому
+                общению. LangLink — это платформа нового поколения, которая
+                использует передовые технологии искусственного интеллекта для
+                мгновенного перевода речи.
+              </p>
+              <div class="stats">
+                <div class="stat">
+                  <div class="stat-number">50+</div>
+                  <div class="stat-label">Поддерживаемых языков</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">99.9%</div>
+                  <div class="stat-label">Точность перевода</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-number">24/7</div>
+                  <div class="stat-label">Доступность сервиса</div>
+                </div>
+              </div>
+            </div>
+            <div class="about-visual">
+              <div class="globe-animation">
+                <div class="globe"></div>
+                <div class="connection-lines">
+                  <div class="line"></div>
+                  <div class="line"></div>
+                  <div class="line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="pricing">
+        <div class="container">
+          <h2 class="section-title">Выберите свой план</h2>
+          <div class="pricing-grid">
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3 class="pricing-title">Basic</h3>
+                <div class="pricing-price">
+                  <span class="price-currency">₽</span>
+                  <span class="price-amount">0</span>
+                  <span class="price-period">/месяц</span>
+                </div>
+              </div>
+              <ul class="pricing-features">
+                <li>✓ До 3 участников в комнате</li>
+                <li>✓ 30 минут в день</li>
+                <li>✓ 5 поддерживаемых языков</li>
+                <li>✓ Базовое качество перевода</li>
+                <li>✗ Сохранение записей</li>
+                <li>✗ Приоритетная поддержка</li>
+              </ul>
+              <button class="btn-secondary w-full">Начать бесплатно</button>
+            </div>
+
+            <div class="pricing-card featured">
+              <div class="pricing-badge">Популярный</div>
+              <div class="pricing-header">
+                <h3 class="pricing-title">Pro</h3>
+                <div class="pricing-price">
+                  <span class="price-currency">₽</span>
+                  <span class="price-amount">999</span>
+                  <span class="price-period">/месяц</span>
+                </div>
+              </div>
+              <ul class="pricing-features">
+                <li>✓ До 10 участников в комнате</li>
+                <li>✓ Безлимитное время</li>
+                <li>✓ Все 5+ языков</li>
+                <li>✓ Высокое качество перевода</li>
+                <li>✓ Сохранение записей</li>
+                <li>✓ Приоритетная поддержка</li>
+              </ul>
+              <button class="btn-primary w-full">Выбрать план</button>
+            </div>
+
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3 class="pricing-title">Business</h3>
+                <div class="pricing-price">
+                  <span class="price-currency">₽</span>
+                  <span class="price-amount">2999</span>
+                  <span class="price-period">/месяц</span>
+                </div>
+              </div>
+              <ul class="pricing-features">
+                <li>✓ Безлимитное количество участников</li>
+                <li>✓ Безлимитное время</li>
+                <li>✓ Все языки + диалекты</li>
+                <li>✓ Премиум качество перевода</li>
+                <li>✓ Облачное хранение записей</li>
+                <li>✓ Персональный менеджер</li>
+              </ul>
+              <button class="btn-secondary w-full">Связаться с нами</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section-title">Свяжитесь с нами</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <h4>Email</h4>
+                  <p>support@langlink.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <h4>Телефон</h4>
+                  <p>+7 (800) 555-0123</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" stroke="currentColor" fill="none">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <h4>Адрес</h4>
+                  <p>Сургут, Россия</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form">
+              <h3>Напишите нам</h3>
+              <div class="form-group">
+                <input type="text" placeholder="Ваше имя" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Email" required />
+              </div>
+              <div class="form-group">
+                <textarea placeholder="Сообщение" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Отправить</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>LangLink</h3>
+            <p>Соединяем мир через общение</p>
+          </div>
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Продукт</h4>
+              <a href="#features">Возможности</a>
+              <a href="login">Войти</a>
+              <a href="#contact">Поддержка</a>
+            </div>
+            <div class="link-group">
+              <h4>Компания</h4>
+              <a href="#about">О нас</a>
+              <a href="#contact">Контакты</a>
+              <a href="#">Блог</a>
+            </div>
+            <div class="link-group">
+              <h4>Правовая информация</h4>
+              <a href="#">Политика конфиденциальности</a>
+              <a href="#">Условия использования</a>
+              <a href="#">Cookies</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 LangLink. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function scrollToFeatures() {
+        document.getElementById("features").scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+
+      function scrollToDemo() {
+        document.getElementById("demo").scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+
+      // Demo translation functionality
+      const translations = {
+        ru: "Привет! Как дела? Меня зовут Анна.",
+        en: "Hello! How are you? My name is Anna.",
+        de: "Hallo! Wie geht es dir? Mein Name ist Anna.",
+        es: "¡Hola! ¿Cómo estás? Mi nombre es Anna.",
+        fr: "Salut! Comment ça va? Je m'appelle Anna.",
+      };
+
+      function simulateTranslation(language) {
+        const subtitleElement = document.getElementById("demo-subtitle");
+        const buttons = document.querySelectorAll(".demo-btn");
+
+        // Update button states
+        buttons.forEach((btn) => btn.classList.remove("active"));
+        event.target.classList.add("active");
+
+        // Simulate typing effect
+        subtitleElement.style.opacity = "0.5";
+        setTimeout(() => {
+          subtitleElement.textContent = translations[language];
+          subtitleElement.style.opacity = "1";
+        }, 300);
+      }
+
+      // Animate language options in hero
+      function animateLanguageOptions() {
+        const options = document.querySelectorAll(".language-option");
+        if (options.length === 0) return;
+
+        let currentIndex = 0;
+
+        setInterval(() => {
+          options.forEach((option) => option.classList.remove("active"));
+          options[currentIndex].classList.add("active");
+          currentIndex = (currentIndex + 1) % options.length;
+        }, 2500);
+      }
+
+      // Stats counter animation
+      function animateCounters() {
+        const counters = document.querySelectorAll(".stat-number");
+
+        counters.forEach((counter) => {
+          const target = counter.textContent;
+          const isNumber = !isNaN(parseFloat(target));
+
+          if (isNumber) {
+            const finalNumber = parseFloat(target);
+            let current = 0;
+            const increment = finalNumber / 50;
+
+            const updateCounter = () => {
+              if (current < finalNumber) {
+                current += increment;
+                if (target.includes(".")) {
+                  counter.textContent = current.toFixed(1);
+                } else {
+                  counter.textContent = Math.ceil(current);
+                }
+                requestAnimationFrame(updateCounter);
+              } else {
+                counter.textContent = target;
+              }
+            };
+
+            updateCounter();
+          }
+        });
+      }
+
+      // Initialize animations on page load
+      document.addEventListener("DOMContentLoaded", () => {
+        animateLanguageOptions();
+
+        // Add smooth scrolling to all internal links
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if (target) {
+              target.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+
+        // Trigger counter animation when stats come into view
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (
+                entry.isIntersecting &&
+                entry.target.classList.contains("hero-stats")
+              ) {
+                animateCounters();
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.5 },
+        );
+
+        const statsSection = document.querySelector(".hero-stats");
+        if (statsSection) {
+          observer.observe(statsSection);
+        }
+      });
+
+      // Contact form submission
+      const contactForm = document.querySelector(".contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          alert("Спасибо за сообщение! Мы свяжемся с вами в ближайшее время.");
+          e.target.reset();
+        });
+      }
+    </script>
+  </body>
+</html>
